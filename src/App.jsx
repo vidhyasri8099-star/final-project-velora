@@ -138,7 +138,7 @@ function App() {
   const [page, setPage] = useState("home");
   const [showCart, setShowCart] = useState(false);
   useEffect(() => {
-  fetch("http://localhost:5000/api/products")
+  fetch("https://velora-backend-v7dk.onrender.com/api/products")
     .then((response) => response.json())
     .then((data) => {
       setProducts(
